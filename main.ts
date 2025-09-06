@@ -9,3 +9,4 @@ MQTT.onEsp32DataReceived(function (data) {
 })
 MQTT.initializeUART(SerialPin.P1, SerialPin.P2)
 MQTT.setConnectionInfo("microbit-control", "InwO", "11222222")
+MQTT.connect()
